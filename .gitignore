@@ -1,0 +1,47 @@
+
+# Python cache and temp files
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg
+*.egg-info
+*.log
+*.tmp
+*.swp
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Datasets and outputs
+yolo_dataset/
+
+
+# Checkpoints (allow only final model)
+
+
+
+# System and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Jupyter and temporary notebooks
+*.ipynb_checkpoints/
+
+# Other temp folders
+logs/
+outputs/
+cache/
+# Custom scripts not to upload
+augment_dataset_images.py
+duplicate_json_for_augmentations.py
+labelme_to_yolo.py
+
+# YOLO pretrained weights you don’t want to upload
+yolo11n-seg.pt
+yolo11n.pt
+yolo11s.pt
